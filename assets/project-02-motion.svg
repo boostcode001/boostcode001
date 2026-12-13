@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="218" viewBox="0 0 1200 218" role="img" aria-label="02 Vision AI 동작 추론 플랫폼">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#121D33"/>
+  </linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.035"/>
+  </pattern>
+  <style>
+    .t { font-family: 'Pretendard','Noto Sans KR','Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif; }
+    .m { font-family: 'JetBrains Mono','D2Coding','Consolas',monospace; }
+    .flow { stroke-dasharray: 6 6; animation: dash 1.4s linear infinite; }
+    @keyframes dash { to { stroke-dashoffset: -24; } }
+  </style>
+</defs>
+<rect x="1" y="1" width="1198" height="216" rx="22" fill="url(#bg)" stroke="#26324A" stroke-width="2"/>
+<rect x="1" y="1" width="1198" height="216" rx="22" fill="url(#grid)"/>
+<rect x="1" y="1" width="8" height="216" rx="4" fill="#38BDF8"/>
+<text x="48" y="66" class="m" font-size="22" font-weight="700" fill="#38BDF8">02</text>
+<text x="96" y="66" class="t" font-size="30" font-weight="800" fill="#E6EDF3">Vision AI 동작 추론 플랫폼</text>
+<text x="484" y="66" class="t" font-size="18" fill="#9AA7B8">KH 교과10</text>
+<text x="96" y="108" class="t" font-size="19" fill="#E6EDF3" fill-opacity="0.88">운동 영상 속 사람별 동작을 판정해 보여주는 웹 서비스를 개인 버전으로 구현했습니다.</text>
+<text x="96" y="138" class="t" font-size="19" fill="#E6EDF3" fill-opacity="0.88">업로드 · 웹캠 입력부터 비동기 분석, 결과 저장, 관리자 대시보드까지 연결했습니다.</text>
+<rect x="96" y="160" width="109" height="30" rx="15" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.45"/><text x="150" y="180" text-anchor="middle" class="t" font-size="15" fill="#38BDF8">Django DRF</text>
+<rect x="214.8" y="160" width="139" height="30" rx="15" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.45"/><text x="284" y="180" text-anchor="middle" class="t" font-size="15" fill="#38BDF8">Celery · Redis</text>
+<rect x="364.20000000000005" y="160" width="87" height="30" rx="15" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.45"/><text x="408" y="180" text-anchor="middle" class="t" font-size="15" fill="#38BDF8">FastAPI</text>
+<rect x="461.1" y="160" width="113" height="30" rx="15" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.45"/><text x="518" y="180" text-anchor="middle" class="t" font-size="15" fill="#38BDF8">PostgreSQL</text>
+<rect x="584.1" y="160" width="78" height="30" rx="15" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.45"/><text x="623" y="180" text-anchor="middle" class="t" font-size="15" fill="#38BDF8">Docker</text>
+<rect x="943" y="38" width="209" height="32" rx="16" fill="#2DD4BF" fill-opacity="0.14" stroke="#2DD4BF" stroke-opacity="0.5"/>
+<text x="1047" y="59" text-anchor="middle" class="t" font-size="15" fill="#2DD4BF">개인 버전 · 모델은 팀 학습</text>
+</svg>

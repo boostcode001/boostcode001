@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="218" viewBox="0 0 1200 218" role="img" aria-label="01 TnT">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#121D33"/>
+  </linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.035"/>
+  </pattern>
+  <style>
+    .t { font-family: 'Pretendard','Noto Sans KR','Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif; }
+    .m { font-family: 'JetBrains Mono','D2Coding','Consolas',monospace; }
+    .flow { stroke-dasharray: 6 6; animation: dash 1.4s linear infinite; }
+    @keyframes dash { to { stroke-dashoffset: -24; } }
+  </style>
+</defs>
+<rect x="1" y="1" width="1198" height="216" rx="22" fill="url(#bg)" stroke="#26324A" stroke-width="2"/>
+<rect x="1" y="1" width="1198" height="216" rx="22" fill="url(#grid)"/>
+<rect x="1" y="1" width="8" height="216" rx="4" fill="#38BDF8"/>
+<text x="48" y="66" class="m" font-size="22" font-weight="700" fill="#38BDF8">01</text>
+<text x="96" y="66" class="t" font-size="30" font-weight="800" fill="#E6EDF3">TnT</text>
+<text x="166" y="66" class="t" font-size="18" fill="#9AA7B8">Thumb'n Title · 캡스톤</text>
+<text x="96" y="108" class="t" font-size="19" fill="#E6EDF3" fill-opacity="0.88">영상을 씬 단위로 분석해 썸네일 후보를 순위별로 추천하고 유튜브 제목까지 만드는 웹 서비스.</text>
+<text x="96" y="138" class="t" font-size="19" fill="#E6EDF3" fill-opacity="0.88">ML 엔진을 뺀 화면 · API · 비동기 처리 · 컨테이너 구성을 맡았습니다.</text>
+<rect x="96" y="160" width="70" height="30" rx="15" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.45"/><text x="131" y="180" text-anchor="middle" class="t" font-size="15" fill="#38BDF8">React</text>
+<rect x="175.5" y="160" width="87" height="30" rx="15" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.45"/><text x="219" y="180" text-anchor="middle" class="t" font-size="15" fill="#38BDF8">FastAPI</text>
+<rect x="272.4" y="160" width="139" height="30" rx="15" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.45"/><text x="342" y="180" text-anchor="middle" class="t" font-size="15" fill="#38BDF8">Celery · Redis</text>
+<rect x="421.8" y="160" width="87" height="30" rx="15" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.45"/><text x="465" y="180" text-anchor="middle" class="t" font-size="15" fill="#38BDF8">MongoDB</text>
+<rect x="518.7" y="160" width="139" height="30" rx="15" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.45"/><text x="588" y="180" text-anchor="middle" class="t" font-size="15" fill="#38BDF8">Docker · Nginx</text>
+<rect x="668.1000000000001" y="160" width="52" height="30" rx="15" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.45"/><text x="694" y="180" text-anchor="middle" class="t" font-size="15" fill="#38BDF8">JWT</text>
+<rect x="957" y="38" width="195" height="32" rx="16" fill="#2DD4BF" fill-opacity="0.14" stroke="#2DD4BF" stroke-opacity="0.5"/>
+<text x="1055" y="59" text-anchor="middle" class="t" font-size="15" fill="#2DD4BF">4인 팀 · ML 제외 전 파트</text>
+</svg>

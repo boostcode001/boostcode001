@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="218" viewBox="0 0 1200 218" role="img" aria-label="03 조각김치 이물 검출">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#121D33"/>
+  </linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.035"/>
+  </pattern>
+  <style>
+    .t { font-family: 'Pretendard','Noto Sans KR','Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif; }
+    .m { font-family: 'JetBrains Mono','D2Coding','Consolas',monospace; }
+    .flow { stroke-dasharray: 6 6; animation: dash 1.4s linear infinite; }
+    @keyframes dash { to { stroke-dashoffset: -24; } }
+  </style>
+</defs>
+<rect x="1" y="1" width="1198" height="216" rx="22" fill="url(#bg)" stroke="#26324A" stroke-width="2"/>
+<rect x="1" y="1" width="1198" height="216" rx="22" fill="url(#grid)"/>
+<rect x="1" y="1" width="8" height="216" rx="4" fill="#38BDF8"/>
+<text x="48" y="66" class="m" font-size="22" font-weight="700" fill="#38BDF8">03</text>
+<text x="96" y="66" class="t" font-size="30" font-weight="800" fill="#E6EDF3">조각김치 이물 검출</text>
+<text x="355" y="66" class="t" font-size="18" fill="#9AA7B8">KH 교과7 · 8 · 팀</text>
+<text x="96" y="108" class="t" font-size="19" fill="#E6EDF3" fill-opacity="0.88">라벨링 프로그램 구조와 검수 단계, 학습 데이터 분할, 초기(Baseline) 모델,</text>
+<text x="96" y="138" class="t" font-size="19" fill="#E6EDF3" fill-opacity="0.88">그리고 Django DRF 서비스의 초기 구조와 JWT 로그인을 맡았습니다.</text>
+<rect x="96" y="160" width="78" height="30" rx="15" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.45"/><text x="135" y="180" text-anchor="middle" class="t" font-size="15" fill="#38BDF8">Python</text>
+<rect x="184.2" y="160" width="87" height="30" rx="15" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.45"/><text x="228" y="180" text-anchor="middle" class="t" font-size="15" fill="#38BDF8">Tkinter</text>
+<rect x="281.1" y="160" width="78" height="30" rx="15" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.45"/><text x="320" y="180" text-anchor="middle" class="t" font-size="15" fill="#38BDF8">YOLO11</text>
+<rect x="369.3" y="160" width="109" height="30" rx="15" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.45"/><text x="424" y="180" text-anchor="middle" class="t" font-size="15" fill="#38BDF8">Django DRF</text>
+<rect x="488.1" y="160" width="52" height="30" rx="15" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.45"/><text x="514" y="180" text-anchor="middle" class="t" font-size="15" fill="#38BDF8">JWT</text>
+<rect x="962" y="38" width="190" height="32" rx="16" fill="#2DD4BF" fill-opacity="0.14" stroke="#2DD4BF" stroke-opacity="0.5"/>
+<text x="1057" y="59" text-anchor="middle" class="t" font-size="15" fill="#2DD4BF">팀 프로젝트 · 담당 파트</text>
+</svg>
