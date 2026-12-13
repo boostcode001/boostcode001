@@ -24,8 +24,6 @@
 
 ## 👋 About
 
-> **[ 한 줄 슬로건 자리 — 직접 작성 예정 ]**
-
 <table>
 <tr>
 <td width="33%" valign="top">
