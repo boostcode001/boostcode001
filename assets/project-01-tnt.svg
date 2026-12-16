@@ -18,7 +18,7 @@
 <rect x="1" y="1" width="8" height="216" rx="4" fill="#38BDF8"/>
 <text x="48" y="66" class="m" font-size="22" font-weight="700" fill="#38BDF8">01</text>
 <text x="96" y="66" class="t" font-size="30" font-weight="800" fill="#E6EDF3">TnT</text>
-<text x="166" y="66" class="t" font-size="18" fill="#9AA7B8">Thumb'n Title · 캡스톤</text>
+<text x="166" y="66" class="t" font-size="18" fill="#9AA7B8">Thumb'n Title · 대학교 캡스톤디자인</text>
 <text x="96" y="108" class="t" font-size="19" fill="#E6EDF3" fill-opacity="0.88">영상을 씬 단위로 분석해 썸네일 후보를 순위별로 추천하고 유튜브 제목까지 만드는 웹 서비스.</text>
 <text x="96" y="138" class="t" font-size="19" fill="#E6EDF3" fill-opacity="0.88">ML 엔진을 뺀 화면 · API · 비동기 처리 · 컨테이너 구성을 맡았습니다.</text>
 <rect x="96" y="160" width="70" height="30" rx="15" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.45"/><text x="131" y="180" text-anchor="middle" class="t" font-size="15" fill="#38BDF8">React</text>
