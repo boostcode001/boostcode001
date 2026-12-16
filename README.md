@@ -97,7 +97,7 @@ Docker Compose로 서비스 5~6개를 묶어, 명령 한 줄로 전체가 뜨도
 
 <div align="right"><a href="#top"><sub><b>↑ 맨 위로</b></sub></a></div>
 
-<a href="https://github.com/kimss5328-max/4_Vison"><img src="assets/project-03-kimchi.svg" width="100%" alt="03 조각김치 이물 검출: 라벨링 프로그램 · 데이터 분할 · Baseline 모델 · DRF 초기 구조"/></a>
+<a href="https://github.com/kimss5328-max/4_Vison"><img src="assets/project-03-kimchi.svg" width="100%" alt="03 팩토리 컨베이어 벨트 이물질 검사 플랫폼: 라벨링 프로그램 · 데이터 분할 · Baseline 모델 · DRF 초기 구조"/></a>
 
 <table>
 <tr><td width="96" nowrap><b>문제</b></td><td>기업이 제공한 조각김치 이미지 900장의 라벨을 검수해 학습 데이터로 만들고, 이물 검출 모델과 서비스까지 이어야 했습니다.</td></tr>
